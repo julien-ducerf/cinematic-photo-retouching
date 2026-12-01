@@ -35,11 +35,10 @@ The goal is to achieve a result that feels:
 
 without looking artificially generated, over-processed, or visually reinvented.
 
-## Repository Contents
+## Prompts
 
-- `PROMPT.md` — canonical English version
-- `PROMPT.fr.md` — French version
-- `examples/` — example outputs generated from the same source image with different models
+- 🇬🇧 **[English version](PROMPT.md)**
+- 🇫🇷 **[Version française](PROMPT.fr.md)**
 
 ## Example Comparison
 
