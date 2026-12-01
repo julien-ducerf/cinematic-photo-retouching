@@ -49,7 +49,7 @@ Original image, then the same prompt applied with two different models:
 
 | Original | ChatGPT | Nano Banana Pro |
 |---|---|---|
-| ![Original](examples/01-autumn-landscape/original.webp) | ![ChatGPT](examples/01-autumn-landscape/chatgpt.webp) | ![Nano Banana Pro](examples/01-autumn-landscape/nano-banana-pro.webp) |
+| <img src="original.webp" width="240"> | <img src="chatgpt.webp" width="240"> | <img src="nano-banana-pro.webp" width="240"> |
 
 ### Notes on this comparison
 
