@@ -88,6 +88,30 @@ It is particularly suited for:
 - editorial stills
 - cinematic photographic enhancement workflows
 
+## Recommended Workflow
+
+For optimal results, use the dedicated image generation
+and editing interfaces rather than general-purpose AI assistants.
+
+### ChatGPT
+
+- Open [ChatGPT](https://chatgpt.com/).
+- Select the dedicated image creation feature.
+- Upload your original photograph.
+- Paste the complete prompt and generate the result.
+
+### Google Nano Banana
+
+- Open [Google Flow](https://flow.google/).
+- Select the image generation mode.
+- Explicitly select Nano Banana Pro as the image model.
+- Upload your original photograph as a reference.
+- Paste the complete prompt and generate the result.
+
+For Google models, we recommend using Flow rather than
+the Gemini conversational assistant to gain more direct
+control over model selection and image generation.
+
 ## Important Limitation
 
 This prompt expresses a strong preference for fidelity to the original image, but no generative model can guarantee perfect preservation of all details in all cases.
